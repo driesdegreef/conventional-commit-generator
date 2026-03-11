@@ -1,0 +1,20 @@
+{
+  "name": "conventional-commit-generator",
+  "version": "1.0.0",
+  "description": "A vibecoded CLI tool to generate conventional git commits with gitmoji.",
+  "type": "module",
+  "bin": {
+    "ccg": "./index.ts"
+  },
+  "scripts": {
+    "start": "bun run ./index.ts",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "Dries Degreef <contact@dries.xyz>",
+  "license": "MIT",
+  "packageManager": "bun@1.3.10",
+  "dependencies": {
+    "@inquirer/prompts": "^8.3.0"
+  }
+}
